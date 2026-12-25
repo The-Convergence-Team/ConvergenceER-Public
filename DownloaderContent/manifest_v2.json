@@ -1,5 +1,5 @@
 {
-  "commitHash": "3457f2dbbc5d4d6c0a99f4b1c9754feefcda9584",
+  "commitHash": "80f97a713d8a9c3bed76fa57a163bff98665ad80",
   "files": {
     "SeamlessCoop/ersc_settings.ini": {
       "sha256": "d1850b95b38aa52560fa27385a3fa8300a38b707203c17ca60bce20772f3094f",
@@ -526,8 +526,8 @@
       "size": 11671
     },
     "mod/action/script/modules/exposer/GameBasePointers.hks": {
-      "sha256": "6f554e56e7f791aa8d1a051c3edb0e962c6a130b3faac7596eb9ea09e1a45ff8",
-      "size": 14018
+      "sha256": "0d48a57a1352f90125371437b8f27abf2cbc0e5192378ee60b50b0957a0adb85",
+      "size": 15654
     },
     "mod/action/script/modules/exposer/ParamPointers.hks": {
       "sha256": "5ba3ba6080e0b77f175578970d913a3003b6f24369ccfa08f64d86f6a3a8e4a8",
@@ -7570,8 +7570,8 @@
       "size": 118272
     },
     "mod/dll/Scripts-Data-Exposer-FS.dll": {
-      "sha256": "8df7f41ba3e215d8dd7515f4199e5dab360288cdbc40ac4fa9ed6b833b4fbc7d",
-      "size": 81408
+      "sha256": "f1305c86c9f3d9825e30af7dfd6f678f6069ad417835f29aeee06989a922cf70",
+      "size": 104960
     },
     "mod/dll/er_torrent_skin_slots.dll": {
       "sha256": "1750222fd2a41013adb4cdf2052db470a0cf3e47c43e2db3d6327b36a7182226",
