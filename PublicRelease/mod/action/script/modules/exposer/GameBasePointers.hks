@@ -26,18 +26,18 @@ local BIG_UNSIGNED_INT = 107
 -- Reserved for pointers that tend to change with updates
 ---------------------------------------------------------------------------
 
-local _GAME_DATA_MAN =         0x3D64FB8 -- 1.17.2
-local _CS_NOW_LOADING_HELPER = 0x3D67F48 -- 1.17.2
-local _CS_BULLET_MANAGER =     0x3D697C8 -- 1.17.2
-local _WORLD_CHR_MAN =         0x3D6D018 -- 1.17.2
-local _DMG_MAN =               0x3D6D408 -- 1.17.2 (no workey?)
-local _CS_GA_ITEM =            0x3D70920 -- 1.17.2
-local _GAME_MAN =              0x3D709A8 -- 1.17.2
-local _LOCK_TGT_MAN =          0x3D71298 -- 1.17.2
-local _WORLD_MAP_MAN =         0x3D713B0 -- 1.17.2
-local _CS_FE_MAN =             0x3D72910 -- 1.17.2
-local _CS_SESSION_MANAGER =    0x3D81560 -- 1.17.2
-local _CS_WINDOW =             0x4592930 -- 1.17.2
+local _GAME_DATA_MAN = "48 8B 05 ?? ?? ?? ?? 48 85 C0 74 05 48 8B 40 58 C3 C3" -- 1.17.2
+local _CS_NOW_LOADING_HELPER = "48 8B 0D ?? ?? ?? ?? 48 8B 5C 24 58 48 83 C4 30 5F E9 ?? ?? ?? ??" -- 1.17.2
+local _CS_BULLET_MANAGER = "48 8B 0D ?? ?? ?? ?? 8B D7 E8 ?? ?? ?? ?? 48 85 C0 74 ?? 48 8B 4C 24 70" -- 1.17.2
+local _WORLD_CHR_MAN = "48 8B 05 ?? ?? ?? ?? 48 85 C0 74 0F 48 39 88" -- 1.17.2
+local _DMG_MAN = "48 8B 0D ?? ?? ?? ?? 4C 8B 83 F0 0A 00 00 8B 53 5C E8 ?? ?? ?? ?? 48 8B CB" -- 1.17.2 (no workey?)
+local _CS_GA_ITEM = "48 8B 0D ?? ?? ?? ?? 4C 8D 45 38 48 8D 55 28 E8 ?? ?? ?? ?? 90 C6 44 24 20 01 41 B1 01 41 B8 01 00 00 00 48 8D 55 28 48 8B CF E8 ?? ?? ?? ?? C6 44 24 30 00 C6 44 24 28 01 C6 44 24 20 00 44 8B C8 4C 8D 45 28 BA 0E 00 00 00 48 8B CF" -- 1.17.2
+local _GAME_MAN = "48 8B 05 ?? ?? ?? ?? 89 B8 98 0D 00 00 66 89 B8 9C 0D 00 00 E9 ?? ?? ?? ??" -- 1.17.2
+local _LOCK_TGT_MAN = "48 8B 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 85 C0 74 ?? 48 8B B8 88 00 00 00" -- 1.17.2
+local _WORLD_MAP_MAN = "48 8B 0D ?? ?? ?? ?? 83 E0 0F 41 C1 E0 08 44 0B C2 41 C1 E0 08 44 0B C0" -- 1.17.2
+local _CS_FE_MAN = "48 8B 0D ?? ?? ?? ?? 8B D3 E8 ?? ?? ?? ?? 48 85 C0 0F 84 ?? ?? ?? ?? 8B 40 10" -- 1.17.2
+local _CS_SESSION_MANAGER = "48 8B 0D ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8B C8 E8 ?? ?? ?? ?? 84 C0 74 ?? 0F 57 C0 F3 0F 7F 44 24 30 48 89 5C 24 40" -- 1.17.2
+local _CS_WINDOW = "48 8B 0D ?? ?? ?? ?? 48 8D 15 ?? ?? ?? ?? E8 ?? ?? ?? ?? 48 8D 8F C8 00 00 00" -- 1.17.2
 
 -- In WORLD_CHR_MAN
 local _BUDDY_CHR_SET =            0x10FA8 -- 1.17.2
@@ -264,16 +264,16 @@ GAME_BASE = {
         RTX_QUALITY = { _GAME_BASE, SIGNED_INT, _CS_WINDOW, 0x128 },
     },
     DEBUG_FLAGS = { -- TODO Move to ChrIns with propper offsets
-        NO_DEATH_PLAYER = { _GAME_BASE, SIGNED_BYTE, "0x3D6D230" }, -- 1.17.2
-        NO_DEATH_TORRENT = { _GAME_BASE, SIGNED_BYTE, "0x3D6D231" },  -- 1.17.2
-        ONE_SHOT_EVERYTHING = { _GAME_BASE, SIGNED_BYTE, "0x3D6D232" }, -- 1.17.2
-        ALL_NO_CONSUMABLES_CONSUME = { _GAME_BASE, SIGNED_BYTE, "0x3D6D233" }, -- 1.17.2
-        UNLIMITED_SP = { _GAME_BASE, SIGNED_BYTE, "0x3D6D234" }, -- 1.17.2
-        UNLIMITED_FP = { _GAME_BASE, SIGNED_BYTE, "0x3D6AD235" }, -- 1.17.2
-        ALL_NO_ARROW_CONSUME = { _GAME_BASE, SIGNED_BYTE, "0x3D6D236" }, -- 1.17.2
-        HIDE_PLAYER = { _GAME_BASE, SIGNED_BYTE, "0x3D6D238" }, -- 1.17.2
-        SILENCE_PLAYER = { _GAME_BASE, SIGNED_BYTE, "0x3D6D239" }, -- 1.17.2
-        FORCED_PARRY = { _GAME_BASE, SIGNED_BYTE, "0x3D6D23D" }, -- 1.17.2
+        NO_DEATH_PLAYER = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 0F 85 ?? ?? ?? ?? 32 C0 48 83 C4 20 5B C3" }, -- 1.17.2
+        NO_DEATH_TORRENT = { _GAME_BASE, SIGNED_BYTE, "0F B6 15 ?? ?? ?? ?? 48 8B 09 48 83 C4 30 5F 5E 5B E9 ?? ?? ?? ??" },  -- 1.17.2
+        ONE_SHOT_EVERYTHING = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 B9 01 00 00 00 0F B6 DB 0F 45 D9 F6 85 14 01 00 00 40" }, -- 1.17.2
+        ALL_NO_CONSUMABLES_CONSUME = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 75 ?? 45 33 C0 EB ?? 41 B0 01 48 8D 84 24 90 00 00 00 48 89 84 24 A0 00 00 00 41 8B 06 89 84 24 90 00 00 00 48 8D 8E B0 02 00 00 48 8D 94 24 90 00 00 00 E8 ?? ?? ?? ?? 0F B6 D0 F6 C3 02 74 ??" }, -- 1.17.2
+        UNLIMITED_SP = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 75 ?? 32 C0 EB ?? B0 01 F6 C3 01 74 ?? 83 E3 FE 89 5C 24 20 84 C0 75 ??" }, -- 1.17.2
+        UNLIMITED_FP = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 74 ?? B0 01 EB ?? 32 C0 F6 C3 01 74 ?? 83 E3 FE 89 5C 24 20 84 C0 75 ??" }, -- 1.17.2
+        ALL_NO_ARROW_CONSUME = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 0F 85 ?? ?? ?? ?? 48 8B 03 48 8B CB 48 89 74 24 40" }, -- 1.17.2
+        HIDE_PLAYER = { _GAME_BASE, SIGNED_BYTE, "0F B6 05 ?? ?? ?? ?? 88 87 A1 00 00 00 48 8B 4C 24 50 48 33 CC E8 ?? ?? ?? ??" }, -- 1.17.2
+        SILENCE_PLAYER = { _GAME_BASE, SIGNED_BYTE, "C6 05 ?? ?? ?? ?? 01 48 8B CB E8 ?? ?? ?? ?? 90 48 8B C3 48 8B 4D 2F 48 33 CC" }, -- 1.17.2
+        FORCED_PARRY = { _GAME_BASE, SIGNED_BYTE, "80 3D ?? ?? ?? ?? 00 75 ?? 32 DB 40 F6 C7 08 74 ?? 83 E7 F7 89 7C 24 20" }, -- 1.17.2
     },
     MENU_DELAY = { _GAME_BASE, FLOAT, "0x458FC7C" }, -- 1.17.2
 }
