@@ -32,22 +32,6 @@
     "AvatarUrl": "https://cdn.discordapp.com/avatars/1090679546547798048/f5685989069f063f41957f664c178113.png"
   },
   {
-    "DiscordUserId": "241375390545870848",
-    "Name": "AcetoneEyedrops",
-    "InternalName": "Ace",
-    "Title": "Lead Animator and Level Designer",
-    "Type": "Developer",
-    "AvatarUrl": "https://cdn.discordapp.com/avatars/241375390545870848/531ebf603b5b6b61b1b1132eaa446ee9.png"
-  },
-  {
-    "DiscordUserId": "319188274591563779",
-    "Name": "Zeno",
-    "InternalName": "Zeno",
-    "Title": "Lead Level Designer",
-    "Type": "Developer",
-    "AvatarUrl": "https://cdn.discordapp.com/avatars/319188274591563779/edd0e84b5f6564b1fa960d36d93227e1.png"
-  },
-  {
     "DiscordUserId": "187000689644404739",
     "Name": "Solemn",
     "InternalName": "Solemn",
@@ -64,28 +48,12 @@
     "AvatarUrl": "https://cdn.discordapp.com/avatars/101746181775843328/ed862c1b5638e4a855e3660799c4b34d.png"
   },
   {
-    "DiscordUserId": "214535667227557888",
-    "Name": "Tessa_Kitt",
-    "InternalName": "Tessa",
-    "Title": "Level Designer",
-    "Type": "Developer",
-    "AvatarUrl": "https://cdn.discordapp.com/avatars/214535667227557888/960ecae17ff3fad11ea74f415e1152ed.png"
-  },
-  {
     "DiscordUserId": "696647146975264790",
     "Name": "Time",
     "InternalName": "Time",
     "Title": "Level Designer and Wiki Editor",
     "Type": "Developer",
     "AvatarUrl": "https://cdn.discordapp.com/avatars/696647146975264790/a_8d780f2958b781dc80d2e66d4e79e956.png"
-  },
-  {
-    "DiscordUserId": "386206896391979030",
-    "Name": "Kmstr",
-    "InternalName": "Kmstr",
-    "Title": "Animator",
-    "Type": "Developer",
-    "AvatarUrl": "https://cdn.discordapp.com/avatars/386206896391979030/5a77c6aeafcf168fd423eb8aa58f2150.png"
   },
   {
     "DiscordUserId": "320155120534945802",
@@ -571,6 +539,38 @@
     "Name": "鼠人Kasaki",
     "Title": "Chinese",
     "Type": "Translator"
+  },
+  {
+    "DiscordUserId": "241375390545870848",
+    "Name": "AcetoneEyedrops",
+    "InternalName": "Ace",
+    "Title": "Lead Animator and Level Designer",
+    "Type": "FormerContributor",
+    "AvatarUrl": "https://cdn.discordapp.com/avatars/241375390545870848/531ebf603b5b6b61b1b1132eaa446ee9.png"
+  },
+  {
+    "DiscordUserId": "319188274591563779",
+    "Name": "Zeno",
+    "InternalName": "Zeno",
+    "Title": "Lead Level Designer",
+    "Type": "FormerContributor",
+    "AvatarUrl": "https://cdn.discordapp.com/avatars/319188274591563779/edd0e84b5f6564b1fa960d36d93227e1.png"
+  },
+  {
+    "DiscordUserId": "214535667227557888",
+    "Name": "Tessa_Kitt",
+    "InternalName": "Tessa",
+    "Title": "Level Designer",
+    "Type": "FormerContributor",
+    "AvatarUrl": "https://cdn.discordapp.com/avatars/214535667227557888/960ecae17ff3fad11ea74f415e1152ed.png"
+  },
+  {
+    "DiscordUserId": "386206896391979030",
+    "Name": "Kmstr",
+    "InternalName": "Kmstr",
+    "Title": "Animator",
+    "Type": "FormerContributor",
+    "AvatarUrl": "https://cdn.discordapp.com/avatars/386206896391979030/5a77c6aeafcf168fd423eb8aa58f2150.png"
   },
   {
     "DiscordUserId": "530179897633538061",
